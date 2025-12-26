@@ -1,14 +1,8 @@
 pymupdf
-langchain
 requests
 python-dotenv
-markdown
-pdfkit
-weasyprint
 pillow
 concurrent-log-handler
-mermaid.cli
-tqdm
 cv2
 numpy
 ultralytics
