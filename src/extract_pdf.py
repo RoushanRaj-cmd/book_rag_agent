@@ -204,6 +204,9 @@ def extract_text_with_flags(pdf_path: str, detections: List[Dict]) -> List[Dict]
 
         # Sort Top-to-Bottom
         content_items.sort(key=lambda x: x["y"])
+
+        for item in content_items:
+            item.pop("y", None)
         
         pages_data.append({
             "page": page_num + 1,
