@@ -3,6 +3,6 @@ requests
 python-dotenv
 pillow
 concurrent-log-handler
-cv2
+opencv-python
 numpy
 ultralytics
