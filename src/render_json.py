@@ -57,9 +57,10 @@ for chap in data.get("chapters", []):
                 etype = item.get("element_type","")
                 eid = item.get("element_id","")
                 path = item.get("path","")
+                rel_path = path.replace("data/", "/data/", 1)
                 html.append("<figure>")
                 if path:
-                    html.append(f"<img src='{escape(path)}' style='max-width:100%;'>")
+                    html.append(f"<img src='{escape(rel_path)}' style='max-width:100%;'>")
                 html.append(
                     f"<figcaption>{escape(etype)} – {escape(eid)}"
                     f"<span class='tag'>[{escape(etype)}]</span></figcaption>"
