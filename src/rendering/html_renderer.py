@@ -41,7 +41,7 @@ def render_to_html(data: Dict, output_path: Union[str, Path]) -> None:
                     etype, eid = item.get("element_type", ""), item.get("element_id", "")
                     html.append("<figure>")
                     if path:
-                        html.append(f"<img src='{escape(path)}' style='max-width:100%;'>")
+                        html.append(f"<img src='../{escape(Path(path).as_posix())}' style='max-width:100%;'>")
                     html.append(f"<figcaption>{escape(etype)} – {escape(eid)}<span class='tag'>[{escape(etype)}]</span></figcaption>")
                     html.append("</figure>")
 

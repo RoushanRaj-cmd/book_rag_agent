@@ -44,13 +44,13 @@
               "type": "element_ref",
               "element_type": "activity",
               "element_id": "p1_activity_0",
-              "path": "/home/aditya/book_rag_agent/data/extracted/activities/p1_activity_0.png"
+              "path": "extracted/activities/p1_activity_0.png"
             },
             {
               "type": "element_ref",
               "element_type": "image",
               "element_id": "p1_image_1",
-              "path": "/home/aditya/book_rag_agent/data/extracted/images/p1_image_1.png"
+              "path": "extracted/images/p1_image_1.png"
             },
             {
               "type": "paragraph",
@@ -60,19 +60,19 @@
               "type": "element_ref",
               "element_type": "activity",
               "element_id": "p2_activity_0",
-              "path": "/home/aditya/book_rag_agent/data/extracted/activities/p2_activity_0.png"
+              "path": "extracted/activities/p2_activity_0.png"
             },
             {
               "type": "element_ref",
               "element_type": "activity",
               "element_id": "p2_activity_3",
-              "path": "/home/aditya/book_rag_agent/data/extracted/activities/p2_activity_3.png"
+              "path": "extracted/activities/p2_activity_3.png"
             },
             {
               "type": "element_ref",
               "element_type": "image",
               "element_id": "p2_image_1",
-              "path": "/home/aditya/book_rag_agent/data/extracted/images/p2_image_1.png"
+              "path": "extracted/images/p2_image_1.png"
             },
             {
               "type": "paragraph",
@@ -129,7 +129,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p2_equation_2",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p2_equation_2.png"
+              "path": "extracted/equations/p2_equation_2.png"
             },
             {
               "type": "paragraph",
@@ -155,7 +155,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p3_equation_3",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p3_equation_3.png"
+              "path": "extracted/equations/p3_equation_3.png"
             },
             {
               "type": "paragraph",
@@ -177,7 +177,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p3_equation_1",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p3_equation_1.png"
+              "path": "extracted/equations/p3_equation_1.png"
             },
             {
               "type": "paragraph",
@@ -187,13 +187,13 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p3_equation_5",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p3_equation_5.png"
+              "path": "extracted/equations/p3_equation_5.png"
             },
             {
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p3_equation_4",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p3_equation_4.png"
+              "path": "extracted/equations/p3_equation_4.png"
             },
             {
               "type": "paragraph",
@@ -203,7 +203,7 @@
               "type": "element_ref",
               "element_type": "table",
               "element_id": "p3_table_0",
-              "path": "/home/aditya/book_rag_agent/data/extracted/tables/p3_table_0.png"
+              "path": "extracted/tables/p3_table_0.png"
             },
             {
               "type": "paragraph",
@@ -217,7 +217,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p3_equation_2",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p3_equation_2.png"
+              "path": "extracted/equations/p3_equation_2.png"
             },
             {
               "type": "paragraph",
@@ -227,7 +227,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p4_equation_3",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p4_equation_3.png"
+              "path": "extracted/equations/p4_equation_3.png"
             },
             {
               "type": "paragraph",
@@ -237,7 +237,7 @@
               "type": "element_ref",
               "element_type": "table",
               "element_id": "p4_table_1",
-              "path": "/home/aditya/book_rag_agent/data/extracted/tables/p4_table_1.png"
+              "path": "extracted/tables/p4_table_1.png"
             },
             {
               "type": "paragraph",
@@ -251,7 +251,7 @@
               "type": "element_ref",
               "element_type": "table",
               "element_id": "p4_table_2",
-              "path": "/home/aditya/book_rag_agent/data/extracted/tables/p4_table_2.png"
+              "path": "extracted/tables/p4_table_2.png"
             },
             {
               "type": "paragraph",
@@ -261,7 +261,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p4_equation_5",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p4_equation_5.png"
+              "path": "extracted/equations/p4_equation_5.png"
             },
             {
               "type": "paragraph",
@@ -275,7 +275,7 @@
               "type": "element_ref",
               "element_type": "table",
               "element_id": "p4_table_0",
-              "path": "/home/aditya/book_rag_agent/data/extracted/tables/p4_table_0.png"
+              "path": "extracted/tables/p4_table_0.png"
             },
             {
               "type": "paragraph",
@@ -285,7 +285,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p4_equation_4",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p4_equation_4.png"
+              "path": "extracted/equations/p4_equation_4.png"
             },
             {
               "type": "paragraph",
@@ -295,7 +295,7 @@
               "type": "element_ref",
               "element_type": "table",
               "element_id": "p5_table_0",
-              "path": "/home/aditya/book_rag_agent/data/extracted/tables/p5_table_0.png"
+              "path": "extracted/tables/p5_table_0.png"
             },
             {
               "type": "paragraph",
@@ -305,7 +305,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p5_equation_1",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p5_equation_1.png"
+              "path": "extracted/equations/p5_equation_1.png"
             },
             {
               "type": "paragraph",
@@ -315,7 +315,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p5_equation_3",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p5_equation_3.png"
+              "path": "extracted/equations/p5_equation_3.png"
             },
             {
               "type": "paragraph",
@@ -337,13 +337,13 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p5_equation_4",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p5_equation_4.png"
+              "path": "extracted/equations/p5_equation_4.png"
             },
             {
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p5_equation_7",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p5_equation_7.png"
+              "path": "extracted/equations/p5_equation_7.png"
             },
             {
               "type": "paragraph",
@@ -361,19 +361,19 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p5_equation_5",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p5_equation_5.png"
+              "path": "extracted/equations/p5_equation_5.png"
             },
             {
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p5_equation_6",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p5_equation_6.png"
+              "path": "extracted/equations/p5_equation_6.png"
             },
             {
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p5_equation_2",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p5_equation_2.png"
+              "path": "extracted/equations/p5_equation_2.png"
             },
             {
               "type": "paragraph",
@@ -387,7 +387,7 @@
               "type": "element_ref",
               "element_type": "inside-question",
               "element_id": "p6_inside-question_3",
-              "path": "/home/aditya/book_rag_agent/data/extracted/images/p6_inside-question_3.png"
+              "path": "extracted/images/p6_inside-question_3.png"
             },
             {
               "type": "paragraph",
@@ -436,13 +436,13 @@
               "type": "element_ref",
               "element_type": "image",
               "element_id": "p6_image_1",
-              "path": "/home/aditya/book_rag_agent/data/extracted/images/p6_image_1.png"
+              "path": "extracted/images/p6_image_1.png"
             },
             {
               "type": "element_ref",
               "element_type": "activity",
               "element_id": "p6_activity_0",
-              "path": "/home/aditya/book_rag_agent/data/extracted/activities/p6_activity_0.png"
+              "path": "extracted/activities/p6_activity_0.png"
             },
             {
               "type": "paragraph",
@@ -452,7 +452,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p6_equation_2",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p6_equation_2.png"
+              "path": "extracted/equations/p6_equation_2.png"
             },
             {
               "type": "paragraph",
@@ -462,7 +462,7 @@
               "type": "element_ref",
               "element_type": "other",
               "element_id": "p7_other_0",
-              "path": "/home/aditya/book_rag_agent/data/extracted/images/p7_other_0.png"
+              "path": "extracted/images/p7_other_0.png"
             },
             {
               "type": "paragraph",
@@ -472,7 +472,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p7_equation_3",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p7_equation_3.png"
+              "path": "extracted/equations/p7_equation_3.png"
             },
             {
               "type": "paragraph",
@@ -486,7 +486,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p7_equation_5",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p7_equation_5.png"
+              "path": "extracted/equations/p7_equation_5.png"
             },
             {
               "type": "paragraph",
@@ -496,7 +496,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p7_equation_4",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p7_equation_4.png"
+              "path": "extracted/equations/p7_equation_4.png"
             },
             {
               "type": "paragraph",
@@ -518,13 +518,13 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p7_equation_1",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p7_equation_1.png"
+              "path": "extracted/equations/p7_equation_1.png"
             },
             {
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p7_equation_6",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p7_equation_6.png"
+              "path": "extracted/equations/p7_equation_6.png"
             },
             {
               "type": "paragraph",
@@ -542,7 +542,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p7_equation_2",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p7_equation_2.png"
+              "path": "extracted/equations/p7_equation_2.png"
             },
             {
               "type": "paragraph",
@@ -560,7 +560,7 @@
               "type": "element_ref",
               "element_type": "image",
               "element_id": "p8_image_3",
-              "path": "/home/aditya/book_rag_agent/data/extracted/images/p8_image_3.png"
+              "path": "extracted/images/p8_image_3.png"
             },
             {
               "type": "paragraph",
@@ -570,7 +570,7 @@
               "type": "element_ref",
               "element_type": "activity",
               "element_id": "p8_activity_2",
-              "path": "/home/aditya/book_rag_agent/data/extracted/activities/p8_activity_2.png"
+              "path": "extracted/activities/p8_activity_2.png"
             },
             {
               "type": "paragraph",
@@ -580,7 +580,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p8_equation_1",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p8_equation_1.png"
+              "path": "extracted/equations/p8_equation_1.png"
             },
             {
               "type": "paragraph",
@@ -594,13 +594,13 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p8_equation_5",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p8_equation_5.png"
+              "path": "extracted/equations/p8_equation_5.png"
             },
             {
               "type": "element_ref",
               "element_type": "image",
               "element_id": "p8_image_4",
-              "path": "/home/aditya/book_rag_agent/data/extracted/images/p8_image_4.png"
+              "path": "extracted/images/p8_image_4.png"
             },
             {
               "type": "paragraph",
@@ -610,7 +610,7 @@
               "type": "element_ref",
               "element_type": "activity",
               "element_id": "p8_activity_0",
-              "path": "/home/aditya/book_rag_agent/data/extracted/activities/p8_activity_0.png"
+              "path": "extracted/activities/p8_activity_0.png"
             },
             {
               "type": "paragraph",
@@ -624,7 +624,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p9_equation_5",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p9_equation_5.png"
+              "path": "extracted/equations/p9_equation_5.png"
             },
             {
               "type": "paragraph",
@@ -634,25 +634,25 @@
               "type": "element_ref",
               "element_type": "activity",
               "element_id": "p9_activity_3",
-              "path": "/home/aditya/book_rag_agent/data/extracted/activities/p9_activity_3.png"
+              "path": "extracted/activities/p9_activity_3.png"
             },
             {
               "type": "element_ref",
               "element_type": "image",
               "element_id": "p9_image_1",
-              "path": "/home/aditya/book_rag_agent/data/extracted/images/p9_image_1.png"
+              "path": "extracted/images/p9_image_1.png"
             },
             {
               "type": "element_ref",
               "element_type": "image",
               "element_id": "p9_image_2",
-              "path": "/home/aditya/book_rag_agent/data/extracted/images/p9_image_2.png"
+              "path": "extracted/images/p9_image_2.png"
             },
             {
               "type": "element_ref",
               "element_type": "activity",
               "element_id": "p9_activity_0",
-              "path": "/home/aditya/book_rag_agent/data/extracted/activities/p9_activity_0.png"
+              "path": "extracted/activities/p9_activity_0.png"
             },
             {
               "type": "paragraph",
@@ -662,7 +662,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p9_equation_4",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p9_equation_4.png"
+              "path": "extracted/equations/p9_equation_4.png"
             },
             {
               "type": "paragraph",
@@ -672,13 +672,13 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p10_equation_5",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p10_equation_5.png"
+              "path": "extracted/equations/p10_equation_5.png"
             },
             {
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p10_equation_4",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p10_equation_4.png"
+              "path": "extracted/equations/p10_equation_4.png"
             },
             {
               "type": "paragraph",
@@ -700,19 +700,19 @@
               "type": "element_ref",
               "element_type": "activity",
               "element_id": "p10_activity_3",
-              "path": "/home/aditya/book_rag_agent/data/extracted/activities/p10_activity_3.png"
+              "path": "extracted/activities/p10_activity_3.png"
             },
             {
               "type": "element_ref",
               "element_type": "inside-question",
               "element_id": "p10_inside-question_1",
-              "path": "/home/aditya/book_rag_agent/data/extracted/images/p10_inside-question_1.png"
+              "path": "extracted/images/p10_inside-question_1.png"
             },
             {
               "type": "element_ref",
               "element_type": "image",
               "element_id": "p10_image_2",
-              "path": "/home/aditya/book_rag_agent/data/extracted/images/p10_image_2.png"
+              "path": "extracted/images/p10_image_2.png"
             },
             {
               "type": "paragraph",
@@ -722,13 +722,13 @@
               "type": "element_ref",
               "element_type": "activity",
               "element_id": "p10_activity_0",
-              "path": "/home/aditya/book_rag_agent/data/extracted/activities/p10_activity_0.png"
+              "path": "extracted/activities/p10_activity_0.png"
             },
             {
               "type": "element_ref",
               "element_type": "image",
               "element_id": "p11_image_0",
-              "path": "/home/aditya/book_rag_agent/data/extracted/images/p11_image_0.png"
+              "path": "extracted/images/p11_image_0.png"
             },
             {
               "type": "paragraph",
@@ -742,7 +742,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p11_equation_1",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p11_equation_1.png"
+              "path": "extracted/equations/p11_equation_1.png"
             },
             {
               "type": "paragraph",
@@ -756,13 +756,13 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p11_equation_4",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p11_equation_4.png"
+              "path": "extracted/equations/p11_equation_4.png"
             },
             {
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p11_equation_5",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p11_equation_5.png"
+              "path": "extracted/equations/p11_equation_5.png"
             },
             {
               "type": "paragraph",
@@ -772,7 +772,7 @@
               "type": "element_ref",
               "element_type": "image",
               "element_id": "p11_image_2",
-              "path": "/home/aditya/book_rag_agent/data/extracted/images/p11_image_2.png"
+              "path": "extracted/images/p11_image_2.png"
             },
             {
               "type": "paragraph",
@@ -786,7 +786,7 @@
               "type": "element_ref",
               "element_type": "activity",
               "element_id": "p11_activity_6",
-              "path": "/home/aditya/book_rag_agent/data/extracted/activities/p11_activity_6.png"
+              "path": "extracted/activities/p11_activity_6.png"
             },
             {
               "type": "paragraph",
@@ -796,7 +796,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p11_equation_3",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p11_equation_3.png"
+              "path": "extracted/equations/p11_equation_3.png"
             },
             {
               "type": "paragraph",
@@ -826,13 +826,13 @@
               "type": "element_ref",
               "element_type": "image",
               "element_id": "p12_image_0",
-              "path": "/home/aditya/book_rag_agent/data/extracted/images/p12_image_0.png"
+              "path": "extracted/images/p12_image_0.png"
             },
             {
               "type": "element_ref",
               "element_type": "activity",
               "element_id": "p12_activity_1",
-              "path": "/home/aditya/book_rag_agent/data/extracted/activities/p12_activity_1.png"
+              "path": "extracted/activities/p12_activity_1.png"
             },
             {
               "type": "paragraph",
@@ -846,7 +846,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p12_equation_3",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p12_equation_3.png"
+              "path": "extracted/equations/p12_equation_3.png"
             },
             {
               "type": "paragraph",
@@ -856,7 +856,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p12_equation_2",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p12_equation_2.png"
+              "path": "extracted/equations/p12_equation_2.png"
             },
             {
               "type": "paragraph",
@@ -878,7 +878,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p12_equation_4",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p12_equation_4.png"
+              "path": "extracted/equations/p12_equation_4.png"
             },
             {
               "type": "paragraph",
@@ -888,7 +888,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p12_equation_6",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p12_equation_6.png"
+              "path": "extracted/equations/p12_equation_6.png"
             },
             {
               "type": "paragraph",
@@ -898,13 +898,13 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p12_equation_5",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p12_equation_5.png"
+              "path": "extracted/equations/p12_equation_5.png"
             },
             {
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p12_equation_7",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p12_equation_7.png"
+              "path": "extracted/equations/p12_equation_7.png"
             },
             {
               "type": "paragraph",
@@ -971,7 +971,7 @@
               "type": "element_ref",
               "element_type": "inside-question",
               "element_id": "p13_inside-question_0",
-              "path": "/home/aditya/book_rag_agent/data/extracted/images/p13_inside-question_0.png"
+              "path": "extracted/images/p13_inside-question_0.png"
             },
             {
               "type": "paragraph",
@@ -1029,7 +1029,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p14_equation_1",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p14_equation_1.png"
+              "path": "extracted/equations/p14_equation_1.png"
             },
             {
               "type": "paragraph",
@@ -1055,7 +1055,7 @@
               "type": "element_ref",
               "element_type": "equation",
               "element_id": "p14_equation_0",
-              "path": "/home/aditya/book_rag_agent/data/extracted/equations/p14_equation_0.png"
+              "path": "extracted/equations/p14_equation_0.png"
             },
             {
               "type": "paragraph",
