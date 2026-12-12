@@ -1,0 +1,18 @@
+[project]
+name = "book-rag-agent"
+version = "1.0.0"
+description = "Layout-aware textbook PDF-to-JSON extraction pipeline combining YOLO instance segmentation with PyMuPDF mask-filtered text structuring."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

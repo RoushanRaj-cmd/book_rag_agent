@@ -1,18 +1,21 @@
-# Environment
-.env
-
-# Python
 __pycache__/
 *.py[cod]
 *$py.class
-*.so
-
-# IDE
-.vscode/
-.idea/
-
-# Model weights (too large for git)
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.env
 *.pt
-
-# Temp files
-/tmp/
+*.onnx
+*.pdf
+data/extracted/*
+!data/extracted/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/raw/*
+!data/raw/.gitkeep
+models/*
+!models/.gitkeep
+outputs/
+*.log

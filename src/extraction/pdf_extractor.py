@@ -1,12 +1,12 @@
-"""PDF text extraction with YOLO mask-based filtering."""
-import fitz
-from typing import List, Dict
+"""PDF text extraction with YOLO segmentation mask filtering."""
 
-from src.extraction.yolo_segmentation import point_inside_mask, boxes_overlap
+from typing import Dict, List
+
+from src.extraction.yolo_segmentation import boxes_overlap, point_inside_mask
 
 
 def group_by_page(detections: List[Dict]) -> Dict[int, List[Dict]]:
-    by_page = {}
+    by_page: Dict[int, List[Dict]] = {}
     for det in detections:
         by_page.setdefault(det["page"], []).append(det)
     return by_page
@@ -25,7 +25,7 @@ def merge_bboxes(a: tuple, b: tuple) -> tuple:
 
 
 def extract_page_text(page, detections: List[Dict]) -> List[Dict]:
-    content = []
+    content: List[Dict] = []
     for block in page.get_text("dict").get("blocks", []):
         if block["type"] != 0:
             continue
@@ -37,26 +37,39 @@ def extract_page_text(page, detections: List[Dict]) -> List[Dict]:
                     texts.append(text)
                     bbox = span_bbox if bbox is None else merge_bboxes(bbox, span_bbox)
             if texts:
-                content.append({"type": "paragraph", "text": " ".join(texts), "y": bbox[1] if bbox else 0})
+                content.append(
+                    {"type": "paragraph", "text": " ".join(texts), "y": bbox[1] if bbox else 0}
+                )
     return content
 
 
 def create_element_refs(detections: List[Dict]) -> List[Dict]:
-    return [{"type": "element_ref", "element_type": d["type"], "element_id": d["element_id"],
-             "path": d["path"], "y": d["bbox_pdf"][1]} for d in detections]
+    return [
+        {
+            "type": "element_ref",
+            "element_type": d["type"],
+            "element_id": d["element_id"],
+            "path": d["path"],
+            "y": d["bbox_pdf"][1],
+        }
+        for d in detections
+    ]
 
 
 def extract_text_from_pdf(pdf_path: str, detections: List[Dict]) -> List[Dict]:
+    import fitz
+
     pdf = fitz.open(pdf_path)
     by_page = group_by_page(detections)
     pages = []
 
-    for idx, page in enumerate(pdf):
-        page_dets = by_page.get(idx, [])
-        content = extract_page_text(page, page_dets) + create_element_refs(page_dets)
-        content.sort(key=lambda x: x["y"])
-        for item in content:
-            item.pop("y", None)
-        pages.append({"page": idx + 1, "content": content})
+    try:
+        for idx, page in enumerate(pdf):
+            page_dets = by_page.get(idx, [])
+            items = extract_page_text(page, page_dets) + create_element_refs(page_dets)
+            items.sort(key=lambda item: item["y"])
+            pages.append({"page": idx + 1, "content": items})
+    finally:
+        pdf.close()
 
     return pages

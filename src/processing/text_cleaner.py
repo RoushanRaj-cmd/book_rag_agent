@@ -1,8 +1,15 @@
 """Text cleaning utilities."""
+
 import re
 from typing import List
 
-HEADER_PATTERNS = [r"Science\s*\d*", r"Reprint\s*\d{4}-\d{2}", r"CHAPTER\s+\d+", r"NCERT\s*", r"^\d+$"]
+HEADER_PATTERNS = [
+    r"Science\s*\d*",
+    r"Reprint\s*\d{4}-\d{2}",
+    r"CHAPTER\s+\d+",
+    r"NCERT\s*",
+    r"^\d+$",
+]
 SENTENCE_END = re.compile(r"[.!?:;]$")
 
 

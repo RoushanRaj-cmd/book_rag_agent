@@ -1,13 +1,15 @@
 """HTML rendering for extracted documents."""
-from pathlib import Path
+
 from html import escape
+from pathlib import Path
 from typing import Dict, Union
 
 
 def render_to_html(data: Dict, output_path: Union[str, Path]) -> None:
     output_path = Path(output_path)
-    
-    html = ["""
+
+    html = [
+        """
 <!DOCTYPE html>
 <html>
 <head>
@@ -25,12 +27,15 @@ def render_to_html(data: Dict, output_path: Union[str, Path]) -> None:
 </style>
 </head>
 <body>
-"""]
+"""
+    ]
 
     html.append(f"<h1>{escape(data.get('document_title', ''))}</h1>")
 
     for ch in data.get("chapters", []):
-        html.append(f"<h2>Chapter {escape(ch.get('chapter_id', ''))}: {escape(ch.get('title', ''))}</h2>")
+        html.append(
+            f"<h2>Chapter {escape(ch.get('chapter_id', ''))}: {escape(ch.get('title', ''))}</h2>"
+        )
         for sec in ch.get("sections", []):
             html.append(f"<h3>{escape(sec.get('section_title', ''))}</h3>")
             for item in sec.get("content", []):
@@ -41,8 +46,14 @@ def render_to_html(data: Dict, output_path: Union[str, Path]) -> None:
                     etype, eid = item.get("element_type", ""), item.get("element_id", "")
                     html.append("<figure>")
                     if path:
-                        html.append(f"<img src='../{escape(Path(path).as_posix())}' style='max-width:100%;'>")
-                    html.append(f"<figcaption>{escape(etype)} – {escape(eid)}<span class='tag'>[{escape(etype)}]</span></figcaption>")
+                        html.append(
+                            f"<img src='../{escape(Path(path).as_posix())}' "
+                            "style='max-width:100%;'>"
+                        )
+                    html.append(
+                        f"<figcaption>{escape(etype)} - {escape(eid)}"
+                        f"<span class='tag'>[{escape(etype)}]</span></figcaption>"
+                    )
                     html.append("</figure>")
 
     html.append("</body></html>")

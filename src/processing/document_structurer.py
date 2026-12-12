@@ -1,6 +1,7 @@
 """Document structuring - chapters, sections, content hierarchy."""
+
 import re
-from typing import List, Dict, Optional
+from typing import Dict, List, Optional
 
 from src.processing.text_cleaner import clean_text, merge_paragraphs
 
